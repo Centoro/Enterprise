@@ -1,4 +1,4 @@
-﻿// =====================================================
+// =====================================================
 // CENTORO ENTERPRISE - COMPLETE SCRIPT
 // =====================================================
 
@@ -12,7 +12,6 @@ document.addEventListener('DOMContentLoaded', function() {
     const menuClose = document.querySelector('.mobile-menu-close');
     
     if (menuToggle && mobileNav) {
-        // Open menu
         menuToggle.addEventListener('click', function(e) {
             e.preventDefault();
             e.stopPropagation();
@@ -170,7 +169,6 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
         
-        // Also search in tables
         const tableRows = document.querySelectorAll('.purchases-table tbody tr');
         tableRows.forEach(row => {
             const text = row.textContent.toLowerCase();
@@ -834,7 +832,6 @@ window.downloadContractPDF = function() {
 // PORTAL SIDEBAR FUNCTIONS
 // =====================================================
 
-// Check if user is logged in
 function checkLoginStatus() {
     const isLoggedIn = localStorage.getItem('portalLoggedIn');
     if (isLoggedIn === 'true') {
@@ -844,7 +841,6 @@ function checkLoginStatus() {
     }
 }
 
-// Show Dashboard (Logged In View)
 function showDashboard() {
     const authContainer = document.getElementById('authContainer');
     const portalDashboard = document.getElementById('portalDashboard');
@@ -853,7 +849,6 @@ function showDashboard() {
     updateProfileInfo();
 }
 
-// Show Login (Logged Out View)
 function showLogin() {
     const authContainer = document.getElementById('authContainer');
     const portalDashboard = document.getElementById('portalDashboard');
@@ -861,7 +856,6 @@ function showLogin() {
     if (portalDashboard) portalDashboard.style.display = 'none';
 }
 
-// Login Function
 function loginUser() {
     const email = document.getElementById('login-email');
     const password = document.getElementById('login-password');
@@ -884,7 +878,6 @@ function loginUser() {
     }
 }
 
-// Register Function
 function registerUser() {
     const name = document.getElementById('reg-name');
     const email = document.getElementById('reg-email');
@@ -922,7 +915,6 @@ function registerUser() {
     }
 }
 
-// Logout Function
 function logout() {
     if (confirm('Are you sure you want to sign out?')) {
         localStorage.removeItem('portalLoggedIn');
@@ -932,7 +924,6 @@ function logout() {
     }
 }
 
-// Update Profile Info in Sidebar
 function updateProfileInfo() {
     const userData = localStorage.getItem('portalUser');
     if (userData) {
@@ -958,7 +949,6 @@ function updateProfileInfo() {
     }
 }
 
-// Toggle sidebar on mobile
 function toggleSidebar() {
     const sidebar = document.getElementById('portalSidebar');
     if (sidebar) {
@@ -966,7 +956,6 @@ function toggleSidebar() {
     }
 }
 
-// Navigate to pages
 function navigateTo(page) {
     const pages = {
         'dashboard': 'dashboard.html',
@@ -985,25 +974,20 @@ function navigateTo(page) {
     }
 }
 
-// Load page content (for sidebar navigation)
 function loadPage(page, element) {
-    // Remove active class from all links
     document.querySelectorAll('.sidebar-link').forEach(link => {
         link.classList.remove('active');
     });
     
-    // Add active class to clicked link
     if (element) {
         element.classList.add('active');
     }
     
-    // Close sidebar on mobile
     if (window.innerWidth <= 768) {
         const sidebar = document.getElementById('portalSidebar');
         if (sidebar) sidebar.classList.remove('active');
     }
     
-    // Navigate to the actual page
     navigateTo(page);
 }
 
@@ -1106,7 +1090,6 @@ function searchPortalContent(query) {
         }
     });
     
-    // Also search in tables
     const tableRows = document.querySelectorAll('.purchases-table tbody tr');
     tableRows.forEach(row => {
         const text = row.textContent.toLowerCase();
