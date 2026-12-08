@@ -7,78 +7,9 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
-
-  <!-- SLIDER FIX: placed after index.css so it wins over the old slider rules -->
-  <style>
-    /* Slider: fixed 16:9 box on desktop, slides cross-fade on top of each other */
-    .banner-slider {
-      position: relative !important;
-      display: block !important;
-      width: 100% !important;
-      max-width: 100% !important;
-      left: 0 !important;
-      right: 0 !important;
-      margin: 0 !important;
-      padding: 0 0 56.25% 0 !important;
-      height: 0 !important;
-      overflow: hidden !important;
-      background: #ffffff !important;
-    }
-    .slide {
-      position: absolute !important;
-      top: 0 !important;
-      left: 0 !important;
-      width: 100% !important;
-      max-width: 100% !important;
-      height: 100% !important;
-      margin: 0 !important;
-      padding: 0 !important;
-      opacity: 0;
-      background: #ffffff;
-      animation: centoroFade 24s linear infinite;
-    }
-    .slide:nth-child(1) { animation-delay: 0s; }
-    .slide:nth-child(2) { animation-delay: 8s; }
-    .slide:nth-child(3) { animation-delay: 16s; }
-    .slide-img {
-      position: absolute !important;
-      top: 0 !important;
-      left: 0 !important;
-      width: 100% !important;
-      height: 100% !important;
-      max-height: none !important;
-      object-fit: cover !important;
-      object-position: center !important;
-    }
-    @keyframes centoroFade {
-      0%   { opacity: 1; }
-      30%  { opacity: 1; }
-      36%  { opacity: 0; }
-      94%  { opacity: 0; }
-      100% { opacity: 1; }
-    }
-
-    /* Desktop / tablet / phone image switching */
-    .desktop-slide { display: block !important; }
-    .tablet-slide  { display: none !important; }
-    .mobile-slide  { display: none !important; }
-
-    @media (max-width: 1024px) {
-      .banner-slider { padding-bottom: 75% !important; }
-      .desktop-slide { display: none !important; }
-      .tablet-slide  { display: block !important; }
-      .mobile-slide  { display: none !important; }
-    }
-    @media (max-width: 768px) {
-      .banner-slider { padding-bottom: 133% !important; }
-      .desktop-slide { display: none !important; }
-      .tablet-slide  { display: none !important; }
-      .mobile-slide  { display: block !important; }
-    }
-  </style>
 </head>
 <body>
-  <!-- NEWS RIBBON - SMALLER -->
+  <!-- NEWS RIBBON -->
   <div class="news-ribbon">
     <div class="news-track">
       <div class="news-item">📌 MON - THU: 09:00 - 17:00</div>
@@ -138,48 +69,47 @@
     <!-- HOME -->
     <div class="page active">
 
-      <!-- SLIDER: 3 SLIDES (Logo, Bull, Info) that fade into each other -->
+      <!-- SLIDER: 3 SLIDES that fade into each other -->
       <div class="banner-slider">
-        
 
           <!-- Slide 1: Centoro Logo -->
           <div class="slide">
-            <img src="https://storage.googleapis.com/centoroenterprise/slidesce/Desktop-Centoro--Logo1920-x-1080-Pix.png" alt="Centoro Enterprise Logo" class="slide-img desktop-slide">
+            <img src="https://storage.cloud.google.com/centoroenterprise/slidesce/Desktop-Centoro--Logo1920-x-1080-Pix.png" alt="Centoro Enterprise Logo" class="slide-img desktop-slide">
             <img src="images/slider-placeholder-tablet-1.jpg" alt="Centoro Enterprise Logo" class="slide-img tablet-slide">
             <img src="images/slider-placeholder-mobile-1.jpg" alt="Centoro Enterprise Logo" class="slide-img mobile-slide">
           </div>
 
           <!-- Slide 2: Centoro Bull -->
           <div class="slide">
-            <img src="https://storage.googleapis.com/centoroenterprise/slidesce/Desktop-Centoro-Bull1920-x-1080-Pix.png" alt="Centoro Enterprise Bull" class="slide-img desktop-slide">
+            <img src="https://storage.cloud.google.com/centoroenterprise/slidesce/Desktop-Centoro-Bull1920-x-1080-Pix.png" alt="Centoro Enterprise Bull" class="slide-img desktop-slide">
             <img src="images/slider-placeholder-tablet-2.jpg" alt="Centoro Enterprise Bull" class="slide-img tablet-slide">
             <img src="images/slider-placeholder-mobile-2.jpg" alt="Centoro Enterprise Bull" class="slide-img mobile-slide">
           </div>
 
           <!-- Slide 3: Centoro Info -->
           <div class="slide">
-            <img src="https://storage.googleapis.com/centoroenterprise/slidesce/Desktop-Centoro--Info1920-x-1080-Pix.png" alt="Centoro Enterprise Info" class="slide-img desktop-slide">
+            <img src="https://storage.cloud.google.com/centoroenterprise/slidesce/Desktop-Centoro--Info1920-x-1080-Pix.png" alt="Centoro Enterprise Info" class="slide-img desktop-slide">
             <img src="images/slider-placeholder-tablet-3.jpg" alt="Centoro Enterprise Info" class="slide-img tablet-slide">
             <img src="images/slider-placeholder-mobile-3.jpg" alt="Centoro Enterprise Info" class="slide-img mobile-slide">
           </div>
 
       </div>
 
-      <!-- STATS - GOLD LINES REMOVED -->
-      <div class="stats-fullwidth" style="border-top: none; border-bottom: none; background: #f5f5f5;">
+      <!-- STATS -->
+      <div class="stats-fullwidth">
         <div class="stats-container">
-          <div class="stat-box" style="border: none; box-shadow: 0 2px 10px rgba(0,0,0,0.06);"><i class="fas fa-download stat-icon"></i><div><span class="stat-value" id="download-count">1.3k</span><span class="stat-label">Downloads</span></div></div>
-          <div class="stat-box" style="border: none; box-shadow: 0 2px 10px rgba(0,0,0,0.06);"><i class="fas fa-file stat-icon"></i><div><span class="stat-value" id="file-count">117</span><span class="stat-label">Files</span></div></div>
-          <div class="stat-box" style="border: none; box-shadow: 0 2px 10px rgba(0,0,0,0.06);"><i class="fas fa-users stat-icon"></i><div><span class="stat-value" id="visitor-count">3.3k</span><span class="stat-label">Visitors</span></div></div>
+          <div class="stat-box"><i class="fas fa-download stat-icon"></i><div><span class="stat-value" id="download-count">1.3k</span><span class="stat-label">Downloads</span></div></div>
+          <div class="stat-box"><i class="fas fa-file stat-icon"></i><div><span class="stat-value" id="file-count">117</span><span class="stat-label">Files</span></div></div>
+          <div class="stat-box"><i class="fas fa-users stat-icon"></i><div><span class="stat-value" id="visitor-count">3.3k</span><span class="stat-label">Visitors</span></div></div>
         </div>
       </div>
 
       <!-- HERO SECTION -->
-      <section class="hero-section" style="background: #000000; color: #ffffff; min-height: 30vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 40px 20px;">
+      <section class="hero-section">
         <div class="hero-content">
-          <h1 class="hero-title" style="color: #ffffff;">UNLEASH YOUR BRAND POWER</h1>
-          <p class="hero-subtitle" style="color: #cccccc;">From concept to creation - we bring your vision to life.</p>
-          <div class="hero-tags"><span style="color: #ffffff;">TECH</span><span class="dot" style="color: #FFC107;">•</span><span style="color: #ffffff;">MULTIMEDIA</span><span class="dot" style="color: #FFC107;">•</span><span style="color: #ffffff;">GROWTH</span></div>
+          <h1 class="hero-title">UNLEASH YOUR BRAND POWER</h1>
+          <p class="hero-subtitle">From concept to creation - we bring your vision to life.</p>
+          <div class="hero-tags"><span>TECH</span><span class="dot">•</span><span>MULTIMEDIA</span><span class="dot">•</span><span>GROWTH</span></div>
         </div>
       </section>
 
@@ -202,33 +132,33 @@
         </div>
       </section>
 
-      <!-- FEATURED WORK (golden borders removed) -->
-      <section class="featured-work-section" style="background: #000000; padding: 50px 20px;">
-        <h2 class="section-title" style="color: #ffffff;">FEATURED WORK</h2>
-        <div class="featured-grid" style="max-width: 1200px; margin: 0 auto 30px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
-          <div class="featured-item" onclick="location.href='work.html'" style="text-align: center; cursor: pointer;">
-            <div class="featured-image" style="width: 100%; aspect-ratio: 1/1; border: none; border-radius: 10px; overflow: hidden; margin-bottom: 12px; background: #1a1a1a; transition: transform 0.3s;"><img src="https://storage.googleapis.com/centoroenterprise/coversce/Centoro-Covers-Brand-Power.jpg" alt="Brand Power" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"></div>
-            <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 4px;">Brand Power</h4>
-            <p style="color: #aaaaaa; font-size: 0.85rem;">Branding & Identity</p>
+      <!-- FEATURED WORK -->
+      <section class="featured-work-section">
+        <h2 class="section-title">FEATURED WORK</h2>
+        <div class="featured-grid">
+          <div class="featured-item" onclick="location.href='work.html'">
+            <div class="featured-image"><img src="https://storage.cloud.google.com/centoroenterprise/coversce/Centoro-Covers-Brand-Power.jpg" alt="Brand Power"></div>
+            <h4>Brand Power</h4>
+            <p>Branding & Identity</p>
           </div>
-          <div class="featured-item" onclick="location.href='work.html'" style="text-align: center; cursor: pointer;">
-            <div class="featured-image" style="width: 100%; aspect-ratio: 1/1; border: none; border-radius: 10px; overflow: hidden; margin-bottom: 12px; background: #1a1a1a; transition: transform 0.3s;"><img src="https://storage.googleapis.com/centoroenterprise/coversce/Centoro-Covers-Web-%26-App-Development.jpg" alt="Web & App" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"></div>
-            <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 4px;">Web & App Development</h4>
-            <p style="color: #aaaaaa; font-size: 0.85rem;">Digital Solutions</p>
+          <div class="featured-item" onclick="location.href='work.html'">
+            <div class="featured-image"><img src="https://storage.cloud.google.com/centoroenterprise/coversce/Centoro-Covers-Web-%26-App-Development.jpg" alt="Web & App"></div>
+            <h4>Web & App Development</h4>
+            <p>Digital Solutions</p>
           </div>
-          <div class="featured-item" onclick="location.href='work.html'" style="text-align: center; cursor: pointer;">
-            <div class="featured-image" style="width: 100%; aspect-ratio: 1/1; border: none; border-radius: 10px; overflow: hidden; margin-bottom: 12px; background: #1a1a1a; transition: transform 0.3s;"><img src="https://storage.googleapis.com/centoroenterprise/coversce/Centoro-Covers-Photography-%26-Videography.jpg" alt="Photography" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"></div>
-            <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 4px;">Photography & Videography</h4>
-            <p style="color: #aaaaaa; font-size: 0.85rem;">Visual Storytelling</p>
+          <div class="featured-item" onclick="location.href='work.html'">
+            <div class="featured-image"><img src="https://storage.cloud.google.com/centoroenterprise/coversce/Centoro-Covers-Photography-%26-Videography.jpg" alt="Photography"></div>
+            <h4>Photography & Videography</h4>
+            <p>Visual Storytelling</p>
           </div>
-          <div class="featured-item" onclick="location.href='work.html'" style="text-align: center; cursor: pointer;">
-            <div class="featured-image" style="width: 100%; aspect-ratio: 1/1; border: none; border-radius: 10px; overflow: hidden; margin-bottom: 12px; background: #1a1a1a; transition: transform 0.3s;"><img src="https://storage.googleapis.com/centoroenterprise/coversce/Centoro-Covers-Beat-Making-%26-Music.jpg" alt="Beat Making" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"></div>
-            <h4 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 4px;">Beat Making & Music</h4>
-            <p style="color: #aaaaaa; font-size: 0.85rem;">Music Production</p>
+          <div class="featured-item" onclick="location.href='work.html'">
+            <div class="featured-image"><img src="https://storage.cloud.google.com/centoroenterprise/coversce/Centoro-Covers-Beat-Making-%26-Music.jpg" alt="Beat Making"></div>
+            <h4>Beat Making & Music</h4>
+            <p>Music Production</p>
           </div>
         </div>
-        <div class="view-all-container" style="text-align: center;">
-          <a class="view-all-link" href="work.html" style="display: inline-block; color: #ffffff; font-size: 1.1rem; font-weight: 600; padding: 10px 28px; border: 2px solid #ffffff; border-radius: 30px; transition: all 0.3s; cursor: pointer; background: transparent;">VIEW ALL WORK →</a>
+        <div class="view-all-container">
+          <a class="view-all-link" href="work.html">VIEW ALL WORK →</a>
         </div>
       </section>
 
