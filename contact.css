@@ -24,17 +24,17 @@ padding-top: 0;
 }
 /* news ribbon */
 .news-ribbon {
-width: 100vw;
-background: #1a1a1a;
-border-top: 2px solid #FFC107;
-border-bottom: 2px solid #FFC107;
-padding: 12px 0;
-overflow: hidden;
-margin-left: -50vw;
-margin-right: -50vw;
-position: relative;
-left: 50%;
-right: 50%;
+  width: 100vw;
+  background: #1a1a1a;
+  border-top: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  padding: 6px 0;
+  overflow: hidden;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
 }
 .news-track {
 display: flex;
